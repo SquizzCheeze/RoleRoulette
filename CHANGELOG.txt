@@ -2,6 +2,14 @@ RoleRoulette - Changelog
 ========================
 
 
+V1.1 (2026-11-28)
+-----
+
+- Options window: the sidebar scrolls when it has more rows than fit, and
+  pages are built a few at a time, so the window no longer stalls the game
+  when it first opens. Shared with SquizzFrames and Squizzumables.
+
+
 V1.0 (2026-10-18)
 -----
 
