@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120105, 120107
 ## Title: RoleRoulette
 ## Notes: Randomly picks roles and specs for you and your friends: one tank, one healer, three DPS. /rr
 ## Author: Squizz
