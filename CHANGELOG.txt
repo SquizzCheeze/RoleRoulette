@@ -2,6 +2,12 @@ RoleRoulette - Changelog
 ========================
 
 
+V1.3 (2026-12-08)
+-----
+
+- Lists patch 12.1.7 only. 12.1.5 is no longer in the game.
+
+
 V1.2 (2026-12-01)
 -----
 

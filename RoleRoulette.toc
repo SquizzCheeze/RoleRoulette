@@ -2,7 +2,7 @@
 ## Title: RoleRoulette
 ## Notes: Randomly picks roles and specs for you and your friends: one tank, one healer, three DPS. /rr
 ## Author: Squizz
-## Version: 1.2
+## Version: 1.3
 ## SavedVariables: RoleRouletteDB
 ## IconTexture: Interface\Icons\INV_Misc_Dice_02
 
